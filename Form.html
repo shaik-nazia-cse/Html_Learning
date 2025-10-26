@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+</head>
+
+<body>
+    <h1>Student Details</h1>
+    <!-- form used to collect user input the input send to the server -->
+    <form action="#" method="post">
+        <!-- user readble is lable -->
+        <lable for="clg">Collage Name</lable>
+        <!-- input with type -->
+        <input type="text" id="clg" placeholder="Enter Collage Name" required ><br><br>
+
+        <lable for="firstname">Name</lable>
+        <input type="text" id="firstname" placeholder="Enter your name" required><br><br>
+
+         <label for="dob">Enter date of birth</label>
+        <input type="date" name="dob" value="dob"><br><br>
+
+        <lable for="email">Email</lable>
+        <input type="email" id="email" placeholder="Enter your Email" required><br><br>
+
+        <lable for="password">Password</lable>
+        <input type="password" id="password" placeholder="Enter your password" required><br><br>
+
+        <lable for="exam">Apply For Exam</lable>
+        <input type="checkbox" id="exam" required ><br><br>
+
+        <lable for="examdate">Choose Exam Date</lable>
+        <select name="examdate" id="examdate">
+            <option value="2024-07-01">1st November 2025</option>
+            <option value="2024-08-01">15st December 2025</option>
+            <option value="2024-09-01">13st November 2025</option>
+        </select>
+        <br><br>
+        <span>Exam Type: </span><br><br>
+
+        
+        <label for="webdevlopment">Web Devlopment</label>
+        <input type="radio" id="webdevlopment" name="select" value="webdevlopment" required ><br><br>
+
+        
+        <label for="cyber">Cyber Security</label>
+        <input type="radio" id="cyber" name="select" value="cyber" required ><br><br>
+
+        
+        <label for="ai">Artificial Intelligence</label>
+        <input type="radio" id="ai" name="select" value="ai" required ><br><br>
+
+        <label for="message"></label>
+        <textarea id="message" rows="4" cols="50" placeholder="Additional Message"></textarea><br><br>
+
+        <input type="submit">
+        <input type="reset">
+    </form>
+</body>
+
+</html>
